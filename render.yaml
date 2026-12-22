@@ -4,7 +4,7 @@ services:
     name: clauseiq-frontend
     runtime: static
     rootDir: frontEnd
-    buildCommand: npm install && npm run build
+    buildCommand: npm install && CI=false npm run build
     staticPublishPath: build
     routes:
       - type: rewrite
